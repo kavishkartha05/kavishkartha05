@@ -6,7 +6,6 @@
 
 🔍 I'm currently researching agent harness privacy
 
-👨🏽‍💻 All of my projects are available on [GitHub](https://github.com/kavishkartha05)
 
 📫 Reach out: kavish01@gmail.com
 ## 🌐 Socials:
