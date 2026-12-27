@@ -1,6 +1,6 @@
 # 👋🏼 Hi, I'm Kavish Kartha
 ## 💫 About Me:
-🚀 Developing SWE interested in agentic AI and LLMs
+🚀 Developing SWE interested in applied AI and platform development
 
 💼 Prev SWE Intern @ PayPal
 
